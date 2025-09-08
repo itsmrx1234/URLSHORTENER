@@ -15,9 +15,9 @@
    ```
 
 3. **Environment Setup:**
-   Create a `.env` file in the root directory with your evaluation token:
-   ```
-   EVALUATION_API_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJNYXBDbGFpbXMiOnsiYXVkIjoiaHR0cDovLzIwLjI0NC41Ni4xNDQvZXZhbHVhdGlvbi1zZXJ2aWNlIiwiZW1haWwiOiIyazIyLmNzY3lzLjIyMTEwODBAZ21haWwuY29tIiwiZXhwIjoxNzU3MzE4Njc1LCJpYXQiOjE3NTczMTc3NzUsImlzcyI6IkFmZm9yZCBNZWRpY2FsIFRlY2hub2xvZ2llcyBQcml2YXRlIExpbWl0ZWQiLCJqdGkiOiJhYmRjN2ZmZS1lOTExLTQxMjMtOTlkNS00OWVlN2Y5ZTJiZTMiLCJsb2NhbGUiOiJlbi1JTiIsIm5hbWUiOiJ2YWliaGF2IGpoYSIsInN1YiI6IjFjOWEwNjhlLTY2NWEtNDZlMS1iYTc1LWM2Zjc2YzVmZDZmOSJ9LCJlbWFpbCI6IjJrMjIuY3NjeXMuMjIxMTA4MEBnbWFpbC5jb20iLCJuYW1lIjoidmFpYmhhdiBqaGEiLCJyb2xsTm8iOiIyMjAxNjQxNzIwMTEyIiwiYWNjZXNzQ29kZSI6InNBV1R1UiIsImNsaWVudElEIjoiMWM5YTA2OGUtNjY1YS00NmUxLWJhNzUtYzZmNzZjNWZkNmY5IiwiY2xpZW50U2VjcmV0IjoiS1pDck5nU0FBSkticVBXZiJ9.bWePI7IYKzlIYmojXHK-ns8-kwOIMGbA7YYi6FaMG70
+   Rename the provided .env.example file to .env:
+   ```bash
+      mv .env.example .env
    ```
 
 ## Running the Application
